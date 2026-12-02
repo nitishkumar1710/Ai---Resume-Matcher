@@ -1,0 +1,25 @@
+[project]
+name = "resume-matcher"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nitish Kumar", email = "nitishrambo31@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "groq>=1.7.0",
+    "pdfplumber>=0.11.11",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.0",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+resume-matcher = "resume_matcher:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
